@@ -19,12 +19,21 @@ When creating a new environment with landing zone, you will customize and deploy
 As you go through this guide, you may reference [this video](https://).
 
 ## Prerequisites
-[Installation guide](https://github.com/alyssaong1/caf-terraform-landingzones/blob/master/documentation/getting_started/getting_started.md)
+[Guide](https://github.com/alyssaong1/caf-terraform-landingzones/blob/master/documentation/getting_started/getting_started.md)
 
-## Deploy starter landing zones
-1. Authenticate with your Azure subscription using Rover
+- Installations 
+- Clone the caf-terraform-landingzones repo (ONLY this repo, assuming we merge starter into here. Otherwise will need to clone both)
+- Open the repo in VSCode remote containers
+- Authenticate with your Azure Subscription using Rover
 
-[Instructions](https://github.com/Azure/caf-terraform-landingzones-starter/tree/starter/configuration#2-login-the-rover-to-azure)
+Now you're ready to start deploying the demo landing zones
 
-2. 
+## Deploy demo landing zones
 
+[Guide](https://github.com/Azure/caf-terraform-landingzones-starter/tree/starter/configuration/demo) 
+
+TODO: Add 1-liner on what Rover is, link to the [main rover page](https://github.com/aztfmod/rover) and [rover CLI flags](https://github.com/aztfmod/rover/blob/master/docs/USAGE.md) so that people understand what the command is. 
+
+TODO: For each level, add a portal view or explanation of components that have been created. e.g., in level 0, we see that the storage accounts for each of the levels have been provisioned. These contain the terraform state files for each of the levels. 
+
+TODO: Could we add 1 policy to deploy on level 1? Nothing being deployed at L1 at the moment. 
