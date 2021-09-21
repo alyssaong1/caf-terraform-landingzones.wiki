@@ -45,7 +45,7 @@ Add step by step instructions....
 
 For a full list of resources you can deploy, please refer to [these examples](https://github.com/aztfmod/terraform-azurerm-caf/tree/master/examples) 
 
-**Advanced topics:**
+### Advanced topics
 - [CI/CD with CAF](https://github.com/alyssaong1/caf-terraform-landingzones/tree/master/documentation#delivery-of-landing-zones) 
 - Vending Machine Pattern with CAF
 - [Other docs](https://github.com/alyssaong1/caf-terraform-landingzones/tree/master/documentation)
