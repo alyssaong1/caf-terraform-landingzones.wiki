@@ -18,7 +18,7 @@ When creating a new environment with landing zone, you will customize and deploy
 
 As you go through this guide, you may reference [this video](https://).
 
-## Prerequisites
+### Prerequisites
 [Guide](https://github.com/alyssaong1/caf-terraform-landingzones/blob/master/documentation/getting_started/getting_started.md)
 
 - Installations 
@@ -28,7 +28,7 @@ As you go through this guide, you may reference [this video](https://).
 
 Now you're ready to start deploying the demo landing zones
 
-## Deploy demo landing zones
+### Deploy demo landing zones
 
 [Guide](https://github.com/Azure/caf-terraform-landingzones-starter/tree/starter/configuration/demo) 
 
@@ -37,3 +37,20 @@ TODO: Add 1-liner on what Rover is, link to the [main rover page](https://github
 TODO: For each level, add a portal view or explanation of components that have been created. e.g., in level 0, we see that the storage accounts for each of the levels have been provisioned. These contain the terraform state files for each of the levels. 
 
 TODO: Could we add 1 policy to deploy on level 1? Nothing being deployed at L1 at the moment. 
+
+### Adding a custom resource to the landing zone
+At some point, you will want to customize the resources deployed into your landing zone for your application. We will walk through an example of how to add a simple Azure Virtual Machine to your level 3 landing zone. The VM will be deployed into a VNET which was created in your level 2 landing zone. 
+
+Add step by step instructions....
+
+For a full list of resources you can deploy, please refer to [these examples](https://github.com/aztfmod/terraform-azurerm-caf/tree/master/examples) 
+
+**Advanced topics:**
+- [CI/CD with CAF](https://github.com/alyssaong1/caf-terraform-landingzones/tree/master/documentation#delivery-of-landing-zones) 
+- Vending Machine Pattern with CAF
+- [Other docs](https://github.com/alyssaong1/caf-terraform-landingzones/tree/master/documentation)
+
+### Customizing or adding your own Terraform modules
+While developing with CAF, you may find that you require some capabilities that are not yet supported by the existing CAF terraform modules. You are welcome to follow [this guide](https://github.com/aztfmod/terraform-azurerm-caf/wiki) to learn how to modify or add CAF terraform modules to support your organization's use case. 
+
+
