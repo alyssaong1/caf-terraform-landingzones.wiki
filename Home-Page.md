@@ -1,5 +1,5 @@
 # Introduction to CAF Landing Zones
-[Watch the following video](https://youtube.com) to get an understanding of landing zones in CAF (Add a thumbnail)
+[CAF Landing Zones Introduction Video](https://youtube.com) - Add a thumbnail
 
 ## Goals
 Cloud Adoption Framework for Azure Terraform landing zones is an Open Source project with the following objectives:
