@@ -39,6 +39,7 @@ TODO: For each level, add a portal view or explanation of components that have b
 TODO: Could we add 1 policy to deploy on level 1? Nothing being deployed at L1 at the moment. 
 
 ### Adding a custom resource to the landing zone
+Day 2 activities.
 At some point, you will want to customize the resources deployed into your landing zone for your application. We will walk through an example of how to add a simple Azure Virtual Machine to your level 3 landing zone. The VM will be deployed into a VNET which was created in your level 2 landing zone. 
 
 Add step by step instructions....
