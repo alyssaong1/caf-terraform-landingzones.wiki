@@ -1,13 +1,12 @@
 Doc will go in starter
 
 Where are you/what is your scenario:
-- Starting from scratch (standalone mode)
-- Have an EA already
+- Starting from scratch (standalone subscription mode - will have limited access to certain things)
+- Or: Have an EA already
 
 
 # Introduction to CAF Landing Zones
-[CAF Landing Zones Introduction Video](https://youtube.com) - Add a thumbnail
-CAF concepts go here
+CAF concepts doc goes here
 
 ## Goals
 Cloud Adoption Framework for Azure Terraform landing zones is an Open Source project with the following objectives:
@@ -44,8 +43,7 @@ Will be different based on scenario.
 TODO: Add 1-liner on what Rover is, link to the [main rover page](https://github.com/aztfmod/rover) and [rover CLI flags](https://github.com/aztfmod/rover/blob/master/docs/USAGE.md) so that people understand what the command is. 
 
 TODO: For each level, add a portal view or explanation of components that have been created. e.g., in level 0, we see that the storage accounts for each of the levels have been provisioned. These contain the terraform state files for each of the levels. 
-
-TODO: Could we add 1 policy to deploy on level 1? Nothing being deployed at L1 at the moment. 
+Check the contoso-2109 branch for latest updates - this is already being explained.
 
 ### Adding a custom resource to the landing zone
 Day 2 activities (will be the same, regardless of scenario)
