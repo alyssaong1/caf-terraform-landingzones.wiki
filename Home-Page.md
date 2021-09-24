@@ -1,10 +1,5 @@
 Doc will go in starter
 
-Where are you/what is your scenario:
-- Starting from scratch (standalone subscription mode - will have limited access to certain things)
-- Or: Have an EA already
-
-
 # Introduction to CAF Landing Zones
 CAF concepts doc goes here
 
@@ -19,7 +14,7 @@ Cloud Adoption Framework for Azure Terraform landing zones is an Open Source pro
 - Foster a community of Azure Terraformers using a common set of practices and sharing best practices.
 
 ## Getting Started
-Now that we have a basic understanding of landing zones, let's start by deploying our own landing zones. In this tutorial, we will deploy level 0-4 landing zones, and the final deployed state will look like this: insert architecture diagram
+Now that we have a basic understanding of landing zones, let's start by deploying our own landing zones. In this tutorial, we will deploy level 0-4 landing zones, and the final deployed state will look like this: insert architecture diagram 
 
 When creating a new environment with landing zone, you will customize and deploy the levels from the level 0 up to level 4. It is important to respect that order to deploy the enterprise configuration and hierarchy as per the [following guidance](https://github.com/Azure/caf-terraform-landingzones/blob/master/documentation/code_architecture/hierarchy.md).
 
@@ -37,13 +32,13 @@ Now you're ready to start deploying the demo landing zones.
 Might need to be updated soon, docker desktop is moving to paid (use docker CE instead)
 
 ### Deploy demo landing zones
-Will be different based on scenario. 
+Where are you/what is your scenario:
+- If your organization has an Enterprise Agreement with Microsoft, please follow [this guide]()
+- If you are running on a standalone subscription (no EA, starting from scratch), please follow [this guide]()
+
 [Guide](https://github.com/Azure/caf-terraform-landingzones-starter/tree/starter/configuration/demo) 
 
 TODO: Add 1-liner on what Rover is, link to the [main rover page](https://github.com/aztfmod/rover) and [rover CLI flags](https://github.com/aztfmod/rover/blob/master/docs/USAGE.md) so that people understand what the command is. 
-
-TODO: For each level, add a portal view or explanation of components that have been created. e.g., in level 0, we see that the storage accounts for each of the levels have been provisioned. These contain the terraform state files for each of the levels. 
-Check the contoso-2109 branch for latest updates - this is already being explained.
 
 ### Adding a custom resource to the landing zone
 Day 2 activities (will be the same, regardless of scenario)
